@@ -2,7 +2,7 @@
 
 Aplicativo móvel desenvolvido em **React Native (Expo)** que reúne em um só lugar duas formas de transporte muito usadas no interior do Nordeste: o **mototáxi** e a **carona solidária**.
 
-> 📲 **Download do APK:** [link do APK](COLE_AQUI_O_LINK_DO_APK)
+> 📲 **Download do APK:** [Garupa-v1.0.0.apk](https://github.com/TheRealLoppiX/garupa-app/releases/download/v1.0.0/Garupa-v1.0.0.apk) · [página da release](https://github.com/TheRealLoppiX/garupa-app/releases/tag/v1.0.0)
 
 ---
 
@@ -150,4 +150,4 @@ Ao final, o EAS mostra um link para baixar o `.apk`, que pode ser instalado dire
 
 ## 👤 Autor
 
-Projeto desenvolvido para a disciplina de Desenvolvimento para Dispositivos Móveis — IF Sertão-PE.
+Projeto acadêmico desenvolvido no IF Sertão-PE.
