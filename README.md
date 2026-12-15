@@ -67,11 +67,23 @@ O **Garupa** resolve os dois problemas:
 
 ## 📱 Telas
 
-| Login | Mototáxi | Corrida | Caronas | Histórico | Perfil |
-|---|---|---|---|---|---|
-| ![](docs/login.png) | ![](docs/inicio.png) | ![](docs/corrida.png) | ![](docs/caronas.png) | ![](docs/historico.png) | ![](docs/perfil.png) |
-
-*(adicione as capturas de tela na pasta `docs/`)*
+<table>
+  <tr>
+    <td align="center"><img src="docs/1-login.jpg" width="220"><br><b>Cadastro</b></td>
+    <td align="center"><img src="docs/2-inicio.jpg" width="220"><br><b>Pedir mototáxi</b></td>
+    <td align="center"><img src="docs/3-corrida.jpg" width="220"><br><b>Corrida em andamento</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/4-avaliacao.jpg" width="220"><br><b>Avaliação do piloto</b></td>
+    <td align="center"><img src="docs/5-caronas.jpg" width="220"><br><b>Lista de caronas</b></td>
+    <td align="center"><img src="docs/6-reserva.jpg" width="220"><br><b>Reservar vaga</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/7-oferecer.jpg" width="220"><br><b>Oferecer carona</b></td>
+    <td align="center"><img src="docs/8-historico.jpg" width="220"><br><b>Histórico e gastos</b></td>
+    <td align="center"><img src="docs/9-perfil.jpg" width="220"><br><b>Perfil</b></td>
+  </tr>
+</table>
 
 ---
 
